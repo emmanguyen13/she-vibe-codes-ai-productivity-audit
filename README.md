@@ -23,11 +23,12 @@ This independent community resource helps teachers, creators, and solopreneurs r
 - It does not need your passwords, API keys, or sensitive personal data.
 
 ## Install in Claude Code
-1. Clone or download this repository.
-2. Create the folder `~/.claude/skills/ai-productivity-audit/`.
-3. Copy this repository's `SKILL.md` into that folder.
-4. Start or reopen Claude Code if needed.
-5. Ask: `Run an AI Productivity Audit. Identify my three most valuable recurring workflows to improve.`
+1. Clone this repository directly into your personal Skills directory:
+
+   `git clone https://github.com/emmanguyen13/she-vibe-codes-ai-productivity-audit.git ~/.claude/skills/ai-productivity-audit`
+
+2. Start or reopen Claude Code if needed.
+3. Ask: `Run an AI Productivity Audit. Identify my three most valuable recurring workflows to improve.`
 
 This is a Markdown instruction Skill. It does not install software, connect accounts, or execute automations by itself.
 
